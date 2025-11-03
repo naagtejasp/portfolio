@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900 dark:bg-[#0b0f1a] dark:text-gray-100;
+}
+
+/* Improve base typography sizes responsively */
+body { @apply text-[15px] leading-relaxed; }
+@screen md { body { @apply text-[16px]; } }
+@screen lg { body { @apply text-[17px]; } }
+
+/* Smooth scrolling between sections */
+html { scroll-behavior: smooth; }
+
+
